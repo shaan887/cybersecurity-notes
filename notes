@@ -1,0 +1,10 @@
+Linux Basics
+ls, cd, pwd, mkdir, rm, cp, mv
+Permissions: chmod, chown
+Processes: ps, top, htop
+Networking Basics
+IP, DNS, HTTP/HTTPS, TCP/UDP
+Commands: ip a, ping, traceroute, netstat, ss
+Web Security Basics
+OWASP Top 10
+XSS, SQLi, CSRF, IDOR
